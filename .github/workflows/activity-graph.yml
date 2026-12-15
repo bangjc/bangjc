@@ -25,33 +25,26 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Clone & Build Activity Graph Generator
+      - name: Clone & Build Activity Graph Server
         run: |
           git clone --depth 1 https://github.com/Ashutosh00710/github-readme-activity-graph.git generator
           cd generator
-          npm ci --ignore-scripts
+          npm ci
+          npm run build
 
-      - name: Render SVG Locally
+      - name: Render SVG via Local Server
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PORT: 3000
         run: |
           mkdir -p dist
-          node -e '
-            const fetchContributions = require("./generator/src/fetcher").default;
-            const createGraph = require("./generator/src/graph").default;
-            const fs = require("fs");
-
-            (async () => {
-              const data = await fetchContributions("bangjc");
-              const svg = createGraph(data, {
-                theme: "tokyo-night",
-                hide_border: true,
-                area: true
-              });
-              fs.writeFileSync("dist/github-activity-graph.svg", svg);
-              console.log("SVG successfully generated!");
-            })();
-          '
+          cd generator
+          npm start &
+          SERVER_PID=$!
+          sleep 3
+          curl -s "http://localhost:3000/graph?username=bangjc&theme=tokyo-night&hide_border=true" -o ../dist/github-activity-graph.svg
+          kill $SERVER_PID
+          head -n 5 ../dist/github-activity-graph.svg
 
       - name: Push SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
