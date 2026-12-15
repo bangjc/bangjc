@@ -1,0 +1,39 @@
+name: Generate Activity Graph SVG
+
+on:
+  # Jalan otomatis setiap hari pukul 00:00 UTC (07:00 WIB)
+  schedule:
+    - cron: "0 0 * * *"
+
+  # Bisa dijalankan manual dari tab Actions -> Run workflow
+  workflow_dispatch:
+
+  # Jalan otomatis setiap ada push ke branch main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate-graph:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate GitHub Activity Graph SVG
+        uses: Karan-19/github-activity-graph-action@v1
+        with:
+          username: bangjc
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          theme: tokyo-night
+          hide_border: "true"
+          output_path: dist/github-activity-graph.svg
+
+      - name: Push SVG to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
