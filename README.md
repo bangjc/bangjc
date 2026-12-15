@@ -115,7 +115,8 @@ Building scalable business systems, automating workflows, and transforming ideas
 </p>
 
 <p align="center">       
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bangjc&theme=tokyo-night" />
+  <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=bangjc&theme=tokyo-night" /><br> -->
+  <img src="https://raw.githubusercontent.com/bangjc/bangjc/output/github-activity-graph.svg" /><br>
   <img src="https://komarev.com/ghpvc/?username=bangjc&style=for-the-badge" />
 </p>
 <p align="center">
