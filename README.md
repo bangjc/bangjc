@@ -26,16 +26,29 @@ Building scalable business systems, automating workflows, and transforming ideas
 </p>
 
 <p align="center">
-💼 IT Department Head • 🏗️ Odoo ERP Developer • ⚙️ Business Automation
-📊 Dashboard & Reporting • 📱 AppSheet • ☁️ Google Workspace
-🧩 System Integration • 📚 SOP Documentation • 🤖 AI for Business
-</p>
-
-<p align="center">
 <i>"Building systems that make people work smarter, not harder."</i>
 </p>
   
   ---
+
+<h2 align="center">💡 Key Solutions & Business Impact</h2>
+
+<table align="center">
+  <tr>
+    <td><b>🏭 Odoo ERP Customization</b></td>
+    <td>Custom modules (Accounting, MRP, CRM, Negotiation & Promotion workflows) and real-time executive reporting dashboards via XML-RPC/JSON-RPC.</td>
+  </tr>
+  <tr>
+    <td><b>⚡ Zero-Cost Internal Apps</b></td>
+    <td>Custom employee attendance systems, real-time helpdesk ticketing portals, and automated approval flows built with Google Apps Script & AppSheet.</td>
+  </tr>
+  <tr>
+    <td><b>🛡️ IT Ops & Infrastructure</b></td>
+    <td>MikroTik DHCP/firewall Telegram bot alerts, automated Windows endpoint diagnostics & maintenance scripts, and interactive MkDocs SOP portals.</td>
+  </tr>
+</table>
+
+---
 
 <table align="center" style="border-collapse: collapse; border: none; width: 100%;">
   <tr>
@@ -48,14 +61,17 @@ Building scalable business systems, automating workflows, and transforming ideas
         <img src="https://img.shields.io/badge/Reviews-2-7dcfff?style=for-the-badge&logo=github&logoColor=white" />
         <img src="https://img.shields.io/badge/Issues-42%2F2137-f7768e?style=for-the-badge&logo=github&logoColor=white" />
       <p>--</p>
-      <p><b>🛠 My Tech Stack</b></p>
-        <img src="https://skillicons.dev/icons?i=python,git,github,vscode" /><br>
-        <img src="https://img.shields.io/badge/Odoo-7A1FA2?logo=odoo&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/AppSheet-4285F4?logo=google&logoColor=white" />
-        <img src="https://img.shields.io/badge/Google%20Sheets-34A853?logo=googlesheets&logoColor=white" />
-        <img src="https://img.shields.io/badge/Apps%20Script-4285F4?logo=google&logoColor=white" />
-        <img src="https://img.shields.io/badge/XML-E34F26" />
+      <p><b>🛠 Tech Stack & Tools</b></p>
+        <img src="https://skillicons.dev/icons?i=python,js,nextjs,html,git,github,vscode,linux,powershell" alt="Skill Icons" /><br><br>
+        <img src="https://img.shields.io/badge/Odoo_ERP-7A1FA2?style=flat-square&logo=odoo&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/AppSheet-4285F4?style=flat-square&logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" />
+        <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white" />
+        <img src="https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white" />
+        <img src="https://img.shields.io/badge/MkDocs_Material-526CFE?style=flat-square&logo=materialformkdocs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
+        <img src="https://img.shields.io/badge/XML-E34F26?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -103,5 +119,6 @@ Building scalable business systems, automating workflows, and transforming ideas
   <img src="https://komarev.com/ghpvc/?username=bangjc&style=for-the-badge" />
 </p>
 <p align="center">
-  <i>Thanks for stopping by — let's connect and build something great together!</i>
+  <b>Looking for an Odoo Developer, IT Systems Architect, or Freelance Consultant?</b><br>
+  Let's connect via <a href="https://www.linkedin.com/in/jenius-calvin/">LinkedIn</a> or <a href="https://t.me/care_sys">Telegram</a> to build something great together!
 </p>
