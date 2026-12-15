@@ -20,14 +20,38 @@ jobs:
   generate-graph:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate GitHub Activity Graph SVG
-        uses: Karan-19/github-activity-graph-action@v1
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          username: bangjc
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          theme: tokyo-night
-          hide_border: "true"
-          output_path: dist/github-activity-graph.svg
+          node-version: "20"
+
+      - name: Clone & Build Activity Graph Generator
+        run: |
+          git clone --depth 1 https://github.com/Ashutosh00710/github-readme-activity-graph.git generator
+          cd generator
+          npm ci --ignore-scripts
+
+      - name: Render SVG Locally
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p dist
+          node -e '
+            const fetchContributions = require("./generator/src/fetcher").default;
+            const createGraph = require("./generator/src/graph").default;
+            const fs = require("fs");
+
+            (async () => {
+              const data = await fetchContributions("bangjc");
+              const svg = createGraph(data, {
+                theme: "tokyo-night",
+                hide_border: true,
+                area: true
+              });
+              fs.writeFileSync("dist/github-activity-graph.svg", svg);
+              console.log("SVG successfully generated!");
+            })();
+          '
 
       - name: Push SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
