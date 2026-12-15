@@ -34,7 +34,7 @@ jobs:
 
       - name: Render SVG via Local Server
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TOKEN: ${{ secrets.PAT_TOKEN }}
           PORT: 3000
         run: |
           mkdir -p dist
