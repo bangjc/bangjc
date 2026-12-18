@@ -55,11 +55,11 @@ Building scalable business systems, automating workflows, and transforming ideas
     <td colspan="2" align="center" style="padding: 10px; border: none; vertical-align: middle; text-align: center;">
       <p><b>My Github Stats</b></p>
         <img src="https://img.shields.io/badge/Stars-5-9ece6a?style=for-the-badge&logo=github&logoColor=white" />
-        <img src="https://img.shields.io/badge/Commits-1815-7aa2f7?style=for-the-badge&logo=git&logoColor=white" />
+        <img src="https://img.shields.io/badge/Commits-1816-7aa2f7?style=for-the-badge&logo=git&logoColor=white" />
         <img src="https://img.shields.io/badge/Repos-29-e0af68?style=for-the-badge&logo=codeforces&logoColor=white" />
         <img src="https://img.shields.io/badge/PRs-19-bb9af7?style=for-the-badge&logo=github&logoColor=white" />
         <img src="https://img.shields.io/badge/Reviews-3-7dcfff?style=for-the-badge&logo=github&logoColor=white" />
-        <img src="https://img.shields.io/badge/Issues-39%2F2143-f7768e?style=for-the-badge&logo=github&logoColor=white" />
+        <img src="https://img.shields.io/badge/Issues-38%2F2143-f7768e?style=for-the-badge&logo=github&logoColor=white" />
       <p>--</p>
       <p><b>🛠 Tech Stack & Tools</b></p>
         <img src="https://skillicons.dev/icons?i=python,js,nextjs,html,git,github,vscode,linux,powershell" alt="Skill Icons" /><br><br>
